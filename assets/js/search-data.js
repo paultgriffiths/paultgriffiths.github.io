@@ -97,6 +97,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_10/";
+            },},{id: "news-welcome-to-our-new-masters-student",
+          title: 'Welcome to our new Masters student',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_12b/";
             },},{id: "news-welcome-to-the-group-dr-rayne-holland",
           title: 'Welcome to the group, Dr Rayne Holland',
           description: "",
@@ -117,6 +122,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_15/";
+            },},{id: "news-congratulations-liszka",
+          title: 'Congratulations Liszka!',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_18/";
             },},{id: "news-welcome-to-the-group-aviva-opsomer",
           title: 'Welcome to the group, Aviva Opsomer',
           description: "",
