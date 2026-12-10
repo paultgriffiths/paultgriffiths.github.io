@@ -6,6 +6,8 @@ on:
       - master
       - main
     paths:
+      - ".well-known/**"
+      - ".nojekyll"
       - "assets/**"
       - "_sass/**"
       - "_scripts/**"
@@ -35,6 +37,8 @@ on:
       - master
       - main
     paths:
+      - ".well-known/**"
+      - ".nojekyll"
       - "assets/**"
       - "_sass/**"
       - "_scripts/**"
